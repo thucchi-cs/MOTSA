@@ -25,7 +25,7 @@ export default function Calendar() {
         </div>   
 
         {/* Upcoming events & updates */}
-        <div className="w-full max-w-4xl px-6 py-14 flex flex-col gap-y-14">
+        {/* <div className="w-full max-w-4xl px-6 py-14 flex flex-col gap-y-14">
           <div>
               <div className="flex items-center gap-x-3 mb-6 border-l-4 border-red-500 pl-4">
                   <span className="text-2xl"></span>
@@ -34,31 +34,17 @@ export default function Calendar() {
 
               <div className="flex flex-col p-6">
                   <p className="text-xl text-[#072c5c] leading-relaxed">
-                    Brand Design Concept Contest Deadline: October 1st, 2026
+                    Missouri TSA Board Meeting: December 7th, 2026
                   </p>
               </div>
               <div className="flex flex-col p-6">
                   <p className="text-xl text-[#072c5c] leading-relaxed">
-                    October Support Zoom Meeting: October 1st, 2026
+                    Computer Science Education Week: December 5-11, 2026
                   </p>
               </div>
-              <div className="flex flex-col p-6">
-                  <p className="text-xl text-[#072c5c] leading-relaxed">
-                    October E-Newsletter Release: October 5th, 2026
-                  </p>
-              </div>
-              <div className="flex flex-col p-6">
-                  <p className="text-xl text-[#072c5c] leading-relaxed">
-                    National TSA Week: October 5-9, 2026
-                  </p>
-              </div>
-              <div className="flex flex-col p-6">
-                  <p className="text-xl text-[#072c5c] leading-relaxed">
-                    Fall Leadership Conference Registration Deadline: October 15th, 2026
-                  </p>
-              </div>
+             
           </div>
-        </div> 
+        </div>  */}
       </main>
     </div>
   );
