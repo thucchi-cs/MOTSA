@@ -38,9 +38,6 @@ export default function Zoom() {
                     <div className="flex flex-col p-6">
                         <p className="text-xl text-[#072c5c] leading-relaxed">3:30pm - 4:30pm</p>
                     </div>
-                    <div className="flex flex-col p-6">
-                        <p className="text-xl text-[#072c5c] leading-relaxed">Next meeting: Thursday September 3rd, 2026</p>
-                    </div>
                 </div>
 
                 {/* Zoom link */}

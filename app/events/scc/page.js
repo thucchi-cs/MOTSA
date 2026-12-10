@@ -45,7 +45,7 @@ export default function SCC() {
                         </div>
                         <div className="flex flex-col p-6">
                             <p className="text-xl text-[#072c5c] leading-relaxed">
-                                More information and registrations coming soon!
+                                Registrations are $110 per attendee. More information coming soon!
                             </p>
                         </div>
                         <div className="flex flex-col p-6 gap-y-5">

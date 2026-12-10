@@ -116,10 +116,10 @@ export default function RegionalConferences() {
                                 </div>
                                 <div className="flex flex-col p-6">
                                     <p className="text-xl text-[#072c5c] leading-relaxed">
-                                        The 2026 Southwest MO Conference was held on February 7th, 2026 at Jarrett STEAM Academy Springfield, MO.
+                                        The 2027 Southwest MO Conference will be held on Saturday, February 13th at Jarrett STEAM Academy in Springfield, MO. More information on registrations will come soon!
                                     </p>
                                 </div>
-                                <div className="flex flex-col p-6">
+                                {/* <div className="flex flex-col p-6">
                                     <p className="text-xl text-[#072c5c] leading-relaxed">
                                         Thank you to all judges, volunteers, and event coordinators who made this event possible!
                                     </p>
@@ -128,7 +128,7 @@ export default function RegionalConferences() {
                                     <Link target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLScZZp5H23GkWJCBhkkbYJJxrmdndv7UFKuurFPOaStAdaHUEg/viewform?usp=preview" className="text-xl text-[#072c5c] leading-relaxed text-blue-500 underline">
                                         Conference Interest Form (must be filled out to receive registration link)
                                     </Link>
-                                </div>
+                                </div> */}
                             </div>
                         </div>
                     </div>

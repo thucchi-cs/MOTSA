@@ -14,7 +14,7 @@ export default function Awards() {
                 Missouri TSA wants to take the opportunity to recognize all of the outstanding work happening in our state! We hope that each of you can take the time to recognize someone - or yourself - for doing extraordinary work! Also, please share this information with your members, their parents, school administration and staff!
             </p>
             <p className="text-lg md:text-2xl px-6 md:px-15 leading-relaxed font-bold">
-                2026 submission deadline: February 28th, 2027 by 5:00 p.m.
+                2027 submission deadline: February 28th, 2027 by 5:00 p.m.
             </p>
 
             {/* Application link */}
