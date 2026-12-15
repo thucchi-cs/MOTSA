@@ -177,6 +177,7 @@ export default function SCC() {
 
                 <div className="grid grid-rows-2 grid-cols-2 gap-x-5 gap-y-5 py-10">
                     <QuickLink target={""} link={"/advisors/forms"} label={"Conference Forms"}></QuickLink>
+                    <QuickLink target={"_blank"} link={"https://docs.google.com/spreadsheets/d/1uu5aTZwrAQCIx7wTOy3t-TPNeFqKHKHt/edit?usp=sharing&ouid=111544718406966150968&rtpof=true&sd=true"} label={"2027 Room List & Schedule"}></QuickLink>
                     <QuickLink target={""} link={"/students/competitive-events"} label={"Competitive Event Details"}></QuickLink>
                     <QuickLink target={"_blank"} link={"https://tsaweb.org/competitions"} label={"List of Competitive Events"}></QuickLink>
                 </div>

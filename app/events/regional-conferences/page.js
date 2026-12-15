@@ -189,12 +189,17 @@ export default function RegionalConferences() {
                             <div className="flex flex-col">
                                 <div className="flex flex-col p-6">
                                     <p className="text-xl text-[#072c5c] leading-relaxed">
-                                        The Southwest Conference is hosted by Springfield School District in Springfield, MO each year. It is the only regional conference that is a qualifying round where competitors must meet a certain criteria in their performance to qualify to attend the State Championship.
+                                        The Southwest Conference is hosted by Springfield Schools District in Springfield, MO each year. This conference will be a qualifying round for students within the Springfield Public Schools District, where competitors must meet a certain criteria in their performance to qualify to attend the State Championship. Other chapters outside of Springfield and inside the Southwest region are welcome to attend this conference and to treat it as a practice round for competitors before the State Championship Conference in April.
                                     </p>
                                 </div>
                                 <div className="flex flex-col p-6">
                                     <p className="text-xl text-[#072c5c] leading-relaxed">
                                         The 2027 Southwest MO Conference will be held on Saturday, February 13th at Jarrett STEAM Academy in Springfield, MO. More information on registrations will come soon!
+                                    </p>
+                                </div>
+                                <div className="flex flex-col p-6">
+                                    <p className="text-xl text-[#072c5c] leading-relaxed">
+                                        For questions, please reach out to Mrs. Betsy Cannella of Kickapoo High School at <a href="mailto:mecannella@spsmail.org" className="text-blue-500 underline">mecannella@spsmail.org</a>
                                     </p>
                                 </div>
                                 {/* <div className="flex flex-col p-6">
